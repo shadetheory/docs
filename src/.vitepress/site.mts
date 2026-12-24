@@ -68,7 +68,10 @@ const groups: { text: string; items: Item[] }[] = [
   },
   {
     text: 'For AI agents',
-    items: [{ text: 'For AI agents', link: '/for-ai-agents', file: 'for-ai-agents.md' }],
+    items: [
+      { text: 'For AI agents', link: '/for-ai-agents', file: 'for-ai-agents.md' },
+      { text: 'SpecReady for Grok Bots', link: '/specready', file: 'specready.md' },
+    ],
   },
 ]
 

@@ -47,6 +47,7 @@ export default defineConfig({
     nav: [
       { text: 'Packages', items: packages.map((p) => ({ text: p.name, link: `/${p.slug}` })) },
       { text: 'Services', link: '/services' },
+      { text: 'SpecReady', link: '/specready' },
       { text: 'Hire Jordan', link: 'https://jordanpartridge.us' },
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/shadetheory' }],
